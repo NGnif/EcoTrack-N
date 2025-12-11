@@ -28,7 +28,6 @@ import { Loader2, Car, Zap, Leaf } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 import { addActivity as addActivityClient } from '@/lib/firestore-service';
 import { useAuth } from '@/lib/auth';
-import { auth } from '@/lib/firebase';
 
 // Schemas
 const transportSchema = z.object({
@@ -77,7 +76,7 @@ export function ActivityLogger() {
     };
 
     const onSubmit = (form: AnyForm) => async (data: any) => {
-        if (!auth.currentUser) {
+        if (!user) {
              toast({
                 variant: 'destructive',
                 title: 'Uh oh! You are not logged in.',
@@ -88,7 +87,7 @@ export function ActivityLogger() {
 
         startTransition(async () => {
             try {
-                await addActivityClient(auth.currentUser!.uid, data);
+                await addActivityClient(user.uid, data);
                 toast({
                     title: 'Activity Logged!',
                     description: `Your ${data.category} activity has been successfully recorded.`,

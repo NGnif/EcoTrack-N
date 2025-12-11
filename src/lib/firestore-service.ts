@@ -4,7 +4,6 @@ import {
   collection,
   doc,
   serverTimestamp,
-  writeBatch,
   Timestamp,
 } from 'firebase/firestore';
 import { db } from '@/lib/firebase';

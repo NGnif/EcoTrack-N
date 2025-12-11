@@ -3,6 +3,7 @@
 out/
 dist/
 .env*
+!.env.example
 *.log
 .vercel/
 .DS_Store

@@ -5,7 +5,7 @@ import { getActivities } from '@/lib/firestore';
 import type { Activity } from '@/lib/types';
 import { useEffect, useState, useMemo } from 'react';
 import { Bar, BarChart, ResponsiveContainer, XAxis, YAxis, Tooltip, Legend } from 'recharts';
-import { format, subDays, isAfter, startOfToday, endOfToday } from 'date-fns';
+import { format, subDays, isAfter, startOfToday } from 'date-fns';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '../ui/card';
 import { Skeleton } from '../ui/skeleton';
 import type { Timestamp } from 'firebase/firestore';

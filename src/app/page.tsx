@@ -15,10 +15,7 @@ type TeamMember = {
 };
 
 const teamMembers: TeamMember[] = [
-  { name: 'Brandon Desbiens', id: '040-783-025', initials: 'BD' },
   { name: 'Nahed Gnifida', id: '041-151-349', initials: 'NG' },
-  { name: 'Kira Ohare', id: '040-984-072', initials: 'KO' },
-  { name: 'Justin Burke', id: '041-151-851', initials: 'JB' },
 ];
 
 export default function LandingPage() {
