@@ -128,3 +128,4 @@ This app is configured for easy deployment with [Firebase Hosting](https://fireb
     ```bash
     firebase deploy --only hosting
     ```
+# EcoTrack-N
